@@ -11,7 +11,7 @@ public partial class ListEntryPage : ContentPage
 	protected override async void OnAppearing()
 	{
 		base.OnAppearing();
-		listView.ItemsSource = await App.Database.GetItemsAsync();
+		listView.ItemsSource = await App.Database.GetShopListAsync();
 	}
 
 	async void OnShopListAddedClicked(object sender, EventArgs e)
